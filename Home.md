@@ -1,5 +1,7 @@
 Welcome to BubbleIsland for the CART315class_project_w2019 wiki!
 
+Youtube Gameplay available at : link to video https://youtu.be/RWKrV3Rtq2Q
+
 # **Project Requirements**
 
 **Teams of 2 to 3 people, adding an "island" to the main scene and extra mechanic to the game.**
