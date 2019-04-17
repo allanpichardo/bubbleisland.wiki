@@ -1,11 +1,13 @@
 Welcome to BubbleIsland for the CART315class_project_w2019 wiki!
 
-**Project Requirements**
+# **Project Requirements**
 
-Teams of 2 to 3 people, adding an "island" to the main scene and extra mechanic to the game.
+**Teams of 2 to 3 people, adding an "island" to the main scene and extra mechanic to the game.**
 
 Martin-John Hearty
+
 Allan Pachardo
+
 Ariana Hipsagh
 
 We added several mechanics to the Bubble Island game, including the water gun, the fan to propel the bubble shuttles to the next platform.
