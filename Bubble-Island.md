@@ -1,6 +1,7 @@
 # Bubble Island
 
-You can play on Bubble Island by clicking on the link https://allanpichardo.github.io/CART315class_project_w2019/
+You can play on Bubble Island by clicking on the link 
+https://allanpichardo.github.io/bubbleisland/
 
 Once you enter Bubble Island you are in your bubble shuttle on your way to find a fan that will push you upwards to get you to the next level.  On first entry, you are instructed to how to use the watergun by pressing enter on your target enemy such as the soap or duckling.  When you use your watergun it will simultaneous burst your bubble shuttle which means you need to find another shuttle to get you to the fan.  You can press the spacebar to jump onto a platform for safety.
 
